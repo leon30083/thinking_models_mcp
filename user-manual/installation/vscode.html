@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VS Code 配置 | 天机</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="../css/tianji-theme.css">
+</head>
+<body>
+    <header class="tianji-header">
+        <nav class="navbar navbar-expand-lg navbar-dark">
+            <div class="container">
+                <a class="navbar-brand" href="../index.html">
+                    <img src="../img/tianji.png" alt="天机 Logo" width="40" height="40" class="d-inline-block align-text-top me-2">
+                    天机 · 思维模型
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav me-auto">
+                        <li class="nav-item"><a class="nav-link" href="../index.html">首页</a></li>
+                        <li class="nav-item"><a class="nav-link" href="../philosophy.html">设计理念</a></li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                安装指南
+                            </a>
+                            <ul class="dropdown-menu">
+                                        <li><a class="dropdown-item" href="index.html">快速安装</a></li>
+                                        <li><a class="dropdown-item" href="vscode.html">VS Code配置</a></li>
+                                        <li><a class="dropdown-item" href="cursor.html">Cursor配置</a></li>
+                                        <li><a class="dropdown-item" href="claude.html">Claude配置</a></li>
+                                        <li><a class="dropdown-item active" href="trae.html">Trae配置</a></li>
+                                        <li><a class="dropdown-item" href="cherry-studio.html">Cherry Studio配置</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                工具文档
+                            </a>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="../tools/index.html">工具概览</a></li>
+                                <li><a class="dropdown-item" href="../tools/exploration.html">探索类工具</a></li>
+                                <li><a class="dropdown-item" href="../tools/problem-solving.html">问题解决类工具</a></li>
+                                <li><a class="dropdown-item" href="../tools/creation.html">创建类工具</a></li>
+                                <li><a class="dropdown-item" href="../tools/system.html">系统与学习类工具</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                思维模型库
+                            </a>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="../models/index.html">模型概览</a></li>
+                                <li><a class="dropdown-item" href="../models/categories.html">分类浏览</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item"><a class="nav-link" href="../faq.html">常见问题</a></li>
+                    </ul>
+                    <form class="d-flex" role="search" action="../search.html" method="get">
+                        <input class="form-control me-2" type="search" name="q" placeholder="搜索" aria-label="Search">
+                        <button class="btn btn-outline-light" type="submit">
+                            <i class="bi bi-search"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </nav>
+    </header>
+    <div class="container my-5">
+        <h1 class="text-center">Visual Studio Code 配置指南</h1>
+        <p class="lead text-center">本文档将指导您如何在 Visual Studio Code 中配置 MCP（Model Context Protocol）服务器</p>
+        <hr>
+        <section>
+            <h2>配置流程</h2>
+            <div class="alert alert-info" role="alert">
+                <i class="bi bi-info-circle"></i> 配置 MCP 服务器需要管理员权限。请确保您具有相应的操作权限。
+            </div>
+            <ol class="mt-4">
+                <li>启动 Visual Studio Code，通过以下任一方式打开设置：
+                    <ul>
+                        <li>点击左下角的齿轮图标，选择"设置"</li>
+                        <img src="../img/anzhuang/vscode-1.png" alt="VS Code 设置图标" class="img-fluid my-2">
+                        <li>或者使用快捷键 <kbd>Ctrl</kbd>+<kbd>,</kbd></li>
+                    </ul>
+                </li>
+                <li>在设置界面中：
+                    <ul>
+                        <li>搜索"mcp"关键字</li>
+                               <img src="../img/anzhuang/vscode-2.png" alt="VS Code 设置图标" class="img-fluid my-2">
+                        <li>找到或创建 <code>mcpServers</code> 配置节点</li>
+                              <img src="../img/anzhuang/vscode-3.png" alt="VS Code 设置图标" class="img-fluid my-2">
+                        <li>按规范格式添加服务器配置信息</li>
+                            <img src="../img/anzhuang/vscode-4.png" alt="VS Code 设置图标" class="img-fluid my-2">
+
+                    </ul>
+                </li>
+                <li>配置完成后，MCP 服务器将在 Agent 模式的工具栏中显示，以供调用</li>
+                  
+                      <img src="../img/anzhuang/vscode-5.png" alt="VS Code 设置图标" class="img-fluid my-2">
+            </ol>
+        </section>
+    </div>
+    <footer class="tianji-footer py-4 mt-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4">
+                    <h5>「天机」思维模型</h5>
+                    <p>将系统性思维方法融入您的思考之境</p>
+                </div>
+                <div class="col-md-2">
+                    <h5>相关链接</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="https://github.com/lanyijianke/thinking_models_mcp" class="text-light">GitHub</a></li>
+                        <li><a href="https://www.npmjs.com/package/@thinking-models/mcp-server" class="text-light">NPM</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-2">
+                    <h5>学习资源</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="../tools/index.html" class="text-light">工具文档</a></li>
+                        <li><a href="../changelog.html" class="text-light">更新日志</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-4">
+                    <h5>联系方式</h5>                    
+                    <div class="row">
+                        <div class="col-6">
+                            <div class="text-center">
+                                <img src="../img/wechat.png" alt="微信二维码" class="img-fluid mb-2" style="max-width: 120px;">
+                                <p class="small text-light mb-0 text-center">微信</p>
+                            </div>
+                        </div>
+                        <div class="col-6">
+                            <div class="text-center">
+                                <img src="../img/gongzhonghao.png" alt="公众号二维码" class="img-fluid mb-2" style="max-width: 120px;">
+                                <p class="small text-light mb-0 text-center">公众号</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <hr>
+            <div class="row">
+                <div class="col text-center">
+                    <p>© 壬辰至乙巳 (2024-2025) 天机思维模型 · 采用 MIT 许可</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "tianji_release": {
+      "type": "stdio",
+      "command": "node",
+      "args": [
+        "e:\\User\\GitHub\\thinking_models_mcp\\node_modules\\@thinking-models\\mcp-server\\build\\thinking_models_server.js"
+      ],
+      "env": {
+        "TZ": "Asia/Shanghai"
+      }
+    }
+  }
+}

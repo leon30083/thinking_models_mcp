@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">    <title>快速安装 | 天机 · 思维模型</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="../css/tianji-theme.css">
+    <!-- 引入中文字体 -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700&family=Noto+Serif+SC:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>    <header class="tianji-header">
+        <nav class="navbar navbar-expand-lg navbar-dark">
+            <div class="container">
+                <a class="navbar-brand" href="../index.html">
+                    <img src="../img/tianji.png" alt="天机 Logo" width="40" height="40" class="d-inline-block align-text-top me-2">
+                    天机 · 思维模型
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav me-auto">
+                        <li class="nav-item"><a class="nav-link" href="../index.html">首页</a></li>
+                        <li class="nav-item"><a class="nav-link" href="../philosophy.html">设计理念</a></li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle active" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                安装指南
+                            </a>
+                            <ul class="dropdown-menu">
+                                        <li><a class="dropdown-item" href="index.html">快速安装</a></li>
+                                        <li><a class="dropdown-item" href="vscode.html">VS Code配置</a></li>
+                                        <li><a class="dropdown-item" href="cursor.html">Cursor配置</a></li>
+                                        <li><a class="dropdown-item" href="claude.html">Claude配置</a></li>
+                                        <li><a class="dropdown-item active" href="trae.html">Trae配置</a></li>
+                                        <li><a class="dropdown-item" href="cherry-studio.html">Cherry Studio配置</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                工具文档
+                            </a>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="../tools/index.html">工具概览</a></li>
+                                <li><a class="dropdown-item" href="../tools/exploration.html">探索类工具</a></li>
+                                <li><a class="dropdown-item" href="../tools/problem-solving.html">问题解决类工具</a></li>
+                                <li><a class="dropdown-item" href="../tools/creation.html">创建类工具</a></li>
+                                <li><a class="dropdown-item" href="../tools/system.html">系统与学习类工具</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                思维模型库
+                            </a>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="../models/index.html">模型概览</a></li>
+                                <li><a class="dropdown-item" href="../models/categories.html">分类浏览</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item"><a class="nav-link" href="../faq.html">常见问题</a></li>
+                    </ul>
+                    <form class="d-flex" role="search" action="../search.html" method="get">
+                        <input class="form-control me-2" type="search" name="q" placeholder="搜索" aria-label="Search">
+                        <button class="btn btn-outline-light" type="submit">
+                            <i class="bi bi-search"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </nav>
+    </header>
+    <script src="../js/nav-loader.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', loadNavMenu);
+    </script>    <main class="container my-5">
+        <section class="row mb-5">
+            <div class="col-lg-10 mx-auto">
+                <p class="lead">
+                    本指南将帮助您快速设置并开始使用"天机"思维模型 MCP 服务器。"天机"采用模型上下文协议（Model Context Protocol, MCP）作为通信标准，可与多种支持 MCP 的客户端配合使用。
+                </p>
+            </div>
+        </section>
+
+        <section class="row mb-5">
+            <div class="col-lg-10 mx-auto">
+                <div class="card border-0 shadow-sm">
+                    <div class="card-body p-4">
+                        <h2 class="h3 mb-4">安装步骤概览</h2>
+                        <div class="d-flex mb-4">
+                            <div class="rounded-circle bg-primary bg-opacity-10 p-3 me-3 d-flex justify-content-center align-items-center" style="width: 60px; height: 60px;">
+                                <h3 class="h5 mb-0 text-primary">1</h3>
+                            </div>
+                            <div>
+                                <h3 class="h5">系统要求</h3>
+                                <p>确认您的系统满足以下最低要求：</p>
+                                <ul>
+                                    <li>Node.js 18.x 或更高版本</li>
+                                    <li>NPM 7.x 或更高版本</li>
+                                    <li>至少 50MB 硬盘空间用于思维模型数据库</li>
+                                    <li>支持 MCP 协议的客户端应用（VS Code, Cursor, Claude 等）</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="d-flex mb-4">
+                            <div class="rounded-circle bg-primary bg-opacity-10 p-3 me-3 d-flex justify-content-center align-items-center" style="width: 60px; height: 60px;">
+                                <h3 class="h5 mb-0 text-primary">2</h3>
+                            </div>
+                            <div>
+                                <h3 class="h5">选择部署方式</h3>
+                                <p>您可以选择以下两种方式部署"天机"服务器：</p>
+                                
+                                <div class="card mb-4">
+                                    <div class="card-header">
+                                        <h4 class="h6 mb-0">方式一：使用 NPX 远程启动服务器（推荐）</h4>
+                                    </div>
+                                    <div class="card-body">
+                                        <p>此方式更简单，无需本地安装完整代码，直接从npm仓库拉取包并运行：</p>
+                                        <div class="bg-light p-3 rounded mb-3">
+                                            <pre class="mb-0"><code>npx --no-cache @thinking-models/mcp-server</code></pre>
+                                        </div>
+                                        <p class="small text-muted">使用 <code>--no-cache</code> 参数确保每次都获取最新版本</p>
+                                    </div>
+                                </div>
+                                
+                                <div class="card">
+                                    <div class="card-header">
+                                        <h4 class="h6 mb-0">方式二：从源码安装（适合自定义开发）</h4>
+                                    </div>
+                                    <div class="card-body">
+                                        <p>此方式适合需要自定义开发或修改服务器代码的场景：</p>
+                                        <div class="bg-light p-3 rounded">
+                                            <pre class="mb-0"><code># 克隆仓库
+git clone https://github.com/lanyijianke/thinking_models_mcp.git
+cd thinking_models_mcp
+
+# 安装依赖
+npm install
+
+# 编译代码
+npm run build
+
+# 启动服务器
+node build/thinking_models_server.js</code></pre>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="d-flex mb-4">
+                            <div class="rounded-circle bg-primary bg-opacity-10 p-3 me-3 d-flex justify-content-center align-items-center" style="width: 60px; height: 60px;">
+                                <h3 class="h5 mb-0 text-primary">3</h3>
+                            </div>
+                            <div>
+                                <h3 class="h5">配置 MCP 客户端</h3>
+                                <p>所有客户端都需要通过配置文件（而非UI界面）进行配置，下面是通用配置格式：</p>
+                                
+                                <div class="card mb-3">
+                                    <div class="card-header">
+                                        <h4 class="h6 mb-0">方式一：使用 NPX 远程启动配置</h4>
+                                    </div>
+                                    <div class="card-body">
+                                        <div class="bg-light p-3 rounded">
+                                            <pre class="mb-0"><code>{
+  "mcpServers": {
+    "thinking-models": {
+      "command": "npx",
+      "args": [
+        "--yes",
+        "--no-cache",
+        "@thinking-models/mcp-server@latest"
+      ]
+    }
+  }
+}</code></pre>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <div class="card">
+                                    <div class="card-header">
+                                        <h4 class="h6 mb-0">方式二：本地运行配置</h4>
+                                    </div>
+                                    <div class="card-body">
+                                        <div class="bg-light p-3 rounded">
+                                            <pre class="mb-0"><code>{
+  "mcpServers": {
+    "tianji": {
+      "command": "node",
+      "args": [
+        "您的路径/thinking_models_mcp/build/thinking_models_server.js"
+      ]
+    }
+  }
+}</code></pre>
+                                        </div>
+                                        <p class="small text-muted mt-2">请将"您的路径"替换为实际的安装路径</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="d-flex mb-4">
+                            <div class="rounded-circle bg-primary bg-opacity-10 p-3 me-3 d-flex justify-content-center align-items-center" style="width: 60px; height: 60px;">
+                                <h3 class="h5 mb-0 text-primary">4</h3>
+                            </div>
+                            <div>
+                                <h3 class="h5">应用配置到客户端</h3>
+                                <p>将上述配置应用到您的客户端中。每个客户端的配置文件位置不同，但格式相同。以下是各客户端的配置指南：</p>
+                                <div class="row g-3">
+                                    <div class="col-md-4">
+                                        <div class="card h-100">
+                                            <div class="card-body">
+                                                <h4 class="h6 card-title">VS Code</h4>
+                                                <p class="card-text small">了解如何在VS Code中应用MCP配置文件</p>
+                                                <a href="vscode.html" class="btn btn-sm btn-outline-primary">VS Code配置详情</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-4">
+                                        <div class="card h-100">
+                                            <div class="card-body">
+                                                <h4 class="h6 card-title">Cursor</h4>
+                                                <p class="card-text small">了解如何在Cursor编辑器中应用MCP配置文件</p>
+                                                <a href="cursor.html" class="btn btn-sm btn-outline-primary">Cursor配置详情</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-4">
+                                        <div class="card h-100">
+                                            <div class="card-body">
+                                                <h4 class="h6 card-title">Claude</h4>
+                                                <p class="card-text small">了解如何在Claude桌面应用中应用MCP配置文件</p>
+                                                <a href="claude.html" class="btn btn-sm btn-outline-primary">Claude配置详情</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="alert alert-warning mt-3">
+                                    <i class="bi bi-exclamation-triangle-fill me-2"></i>
+                                    <strong>重要提示：</strong> 所有客户端均应使用配置文件方式进行配置，而非通过UI界面设置。这样可以确保配置一致且可靠。
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="d-flex mb-4">
+                            <div class="rounded-circle bg-primary bg-opacity-10 p-3 me-3 d-flex justify-content-center align-items-center" style="width: 60px; height: 60px;">
+                                <h3 class="h5 mb-0 text-primary">5</h3>
+                            </div>
+                            <div>
+                                <h3 class="h5">验证安装</h3>
+                                <p>通过客户端发送一个简单请求测试服务器连接是否成功：</p>
+                                <div class="card bg-light border-0 mb-3">
+                                    <div class="card-body">
+                                        <p class="mb-0"><strong>请求示例：</strong> "天机"当前版本号是多少？</p>
+                                    </div>
+                                </div>
+                                <p>如果配置正确，应该收到一个包含版本信息的响应。</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <section class="row mb-5">
+            <div class="col-lg-10 mx-auto">
+                <div class="card border-0 shadow-sm">
+                    <div class="card-body p-4">
+                        <h2 class="h3 mb-4">常见安装问题</h2>
+                        
+                        <div class="accordion" id="installationFAQ">
+                            <div class="accordion-item border-0 mb-3 shadow-sm">
+                                <h2 class="accordion-header">
+                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="false" aria-controls="collapseOne">
+                                        服务器启动但客户端无法连接
+                                    </button>
+                                </h2>
+                                <div id="collapseOne" class="accordion-collapse collapse" data-bs-parent="#installationFAQ">
+                                    <div class="accordion-body">
+                                        <p>可能的原因和解决方案：</p>
+                                        <ul>
+                                            <li><strong>端口冲突</strong>：如果使用网络模式，检查端口是否被其他应用占用</li>
+                                            <li><strong>客户端配置错误</strong>：确认客户端中配置的连接 URL 或命令路径正确</li>
+                                            <li><strong>防火墙限制</strong>：检查防火墙是否允许指定端口的通信</li>
+                                        </ul>
+                                        <p>尝试重启服务器并使用默认配置，先确认基本连接是否可用。</p>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="accordion-item border-0 mb-3 shadow-sm">
+                                <h2 class="accordion-header">
+                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+                                        服务器报错：无法加载模型
+                                    </button>
+                                </h2>
+                                <div id="collapseTwo" class="accordion-collapse collapse" data-bs-parent="#installationFAQ">
+                                    <div class="accordion-body">
+                                        <p>可能的原因和解决方案：</p>
+                                        <ul>
+                                            <li><strong>文件权限问题</strong>：确保模型目录有读取权限</li>
+                                            <li><strong>模型文件格式错误</strong>：检查自定义模型的 JSON 格式是否正确</li>
+                                            <li><strong>安装不完整</strong>：尝试重新安装服务器以确保所有依赖和数据文件完整</li>
+                                        </ul>
+                                        <p>检查服务器日志以获取更详细的错误信息。</p>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="accordion-item border-0 shadow-sm">
+                                <h2 class="accordion-header">
+                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+                                        Node.js 版本兼容性问题
+                                    </button>
+                                </h2>
+                                <div id="collapseThree" class="accordion-collapse collapse" data-bs-parent="#installationFAQ">
+                                    <div class="accordion-body">
+                                        <p>可能的原因和解决方案：</p>
+                                        <ul>
+                                            <li><strong>Node.js 版本过低</strong>：升级 Node.js 到支持的版本（18.x 或更高）</li>
+                                            <li><strong>依赖冲突</strong>：在一个干净的环境中重新安装</li>
+                                        </ul>
+                                        <p>使用 <code>nvm</code>（Node Version Manager）可以轻松切换 Node.js 版本来测试兼容性。</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="row">
+            <div class="col-lg-10 mx-auto">
+                <div class="alert alert-info d-flex" role="alert">
+                    <div class="flex-shrink-0">
+                        <i class="bi bi-info-circle-fill fs-4 me-3"></i>
+                    </div>
+                    <div>
+                        <h4 class="alert-heading">下一步</h4>
+                        <p>成功安装"天机"思维模型 MCP 服务器后，建议：</p>
+                        <ul class="mb-0">
+                            <li>阅读<a href="../philosophy.html" class="alert-link">设计理念</a>了解"天机"的核心思想</li>
+                            <li>探索<a href="../tools/index.html" class="alert-link">工具文档</a>了解可用的思维工具</li>                            <li>浏览<a href="../models/index.html" class="alert-link">思维模型库</a>发现丰富的思维框架</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="tianji-footer py-4 mt-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4">
+                    <h5>「天机」思维模型</h5>
+                    <p>将系统性思维方法融入您的思考之境</p>
+                </div>
+                <div class="col-md-2">
+                    <h5>相关链接</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="https://github.com/lanyijianke/thinking_models_mcp" class="text-light">GitHub</a></li>
+                        <li><a href="https://www.npmjs.com/package/@thinking-models/mcp-server" class="text-light">NPM</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-2">
+                    <h5>学习资源</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="../tools/index.html" class="text-light">工具文档</a></li>
+                        <li><a href="../changelog.html" class="text-light">更新日志</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-4">
+                    <h5>联系方式</h5>                    
+                    <div class="row">
+                        <div class="col-6">
+                            <div class="text-center">
+                                <img src="../img/wechat.png" alt="微信二维码" class="img-fluid mb-2" style="max-width: 120px;">
+                                <p class="small text-light mb-0 text-center">微信</p>
+                            </div>
+                        </div>
+                        <div class="col-6">
+                            <div class="text-center">
+                                <img src="../img/gongzhonghao.png" alt="公众号二维码" class="img-fluid mb-2" style="max-width: 120px;">
+                                <p class="small text-light mb-0 text-center">公众号</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <hr>
+            <div class="row">
+                <div class="col text-center">
+                    <p>© 壬辰至乙巳 (2024-2025) 天机思维模型 · 采用 MIT 许可</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="../js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,13 @@
+{
+  "name": "thinking-models-underscore-mcp",
+  "private": true,
+  "version": "0.0.1",
+  "description": "Underscore-only MCP server for Trae stdio",
+  "license": "MIT",
+  "type": "module",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.2.0",
+    "@thinking-models/mcp-server": "2.2.2",
+    "zod": "3.22.4"
+  }
+}

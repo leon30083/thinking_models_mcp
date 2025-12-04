@@ -1,0 +1,1 @@
+https://github.com/leon30083/thinking_models_mcp.git
